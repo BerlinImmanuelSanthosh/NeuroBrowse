@@ -1,0 +1,16 @@
+allam-2-7b
+meta-llama/llama-prompt-guard-2-22m
+groq/compound
+whisper-large-v3-turbo
+llama-3.1-8b-instant
+meta-llama/llama-4-scout-17b-16e-instruct
+canopylabs/orpheus-arabic-saudi
+openai/gpt-oss-120b
+meta-llama/llama-prompt-guard-2-86m
+openai/gpt-oss-20b
+whisper-large-v3
+groq/compound-mini
+llama-3.3-70b-versatile
+canopylabs/orpheus-v1-english
+openai/gpt-oss-safeguard-20b
+qwen/qwen3-32b
